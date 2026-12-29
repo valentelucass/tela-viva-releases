@@ -1,13 +1,21 @@
-# Tela Viva para Windows
+# Tela Viva 0.3.0 para Windows
 
-[![Baixar o Tela Viva para Windows](assets/baixar-windows.svg)](https://github.com/valentelucass/tela-viva-releases/releases/latest)
+[![Baixar Tela Viva 0.3.0 para Windows x64](assets/baixar-windows.svg)](https://github.com/valentelucass/tela-viva-releases/releases/download/v0.3.0-manual/TelaViva-Setup-0.3.0.msi)
 
-O Tela Viva reúne pesquisa de referências, narração e edição de vídeos em um aplicativo para Windows. O uso do aplicativo exige uma conta Tela Viva.
+**[Baixar o instalador 0.3.0 para Windows x64](https://github.com/valentelucass/tela-viva-releases/releases/download/v0.3.0-manual/TelaViva-Setup-0.3.0.msi)** · [Notas da versão](https://github.com/valentelucass/tela-viva-releases/releases/tag/v0.3.0-manual)
+
+O Tela Viva reúne o Garimpo, o Pauta e React e o Editor de vídeo em uma única janela.
 
 ## Instalar ou atualizar
 
-1. Abra a [versão mais recente](https://github.com/valentelucass/tela-viva-releases/releases/latest) e, em **Assets**, baixe o arquivo `TelaViva-Setup-*.msi`.
-2. Feche o Tela Viva se ele estiver aberto e execute o instalador.
-3. Abra o aplicativo e entre com sua conta Tela Viva.
+1. Salve o trabalho, guarde uma cópia dos projetos e feche o Tela Viva. A versão 0.3.0 usa uma pasta de dados nova e não importa automaticamente os projetos anteriores.
+2. Baixe e execute `TelaViva-Setup-0.3.0.msi` pelo botão acima.
+3. Abra o Tela Viva, entre com sua conta no [portal Lucas Andrade](https://lucasandrade.pro/) e autorize o acesso do aplicativo.
 
-Consulte as notas e os instaladores anteriores no [histórico de releases](https://github.com/valentelucass/tela-viva-releases/releases).
+A instalação da 0.3.0 é manual. O selo **Latest** do GitHub continua na [0.2.19](https://github.com/valentelucass/tela-viva-releases/releases/tag/v0.2.19), a última versão com metadados assinados para o atualizador antigo. O MSI da 0.3.0 não possui assinatura Authenticode.
+
+**SHA-256 do instalador 0.3.0**
+
+`77b0b8df30e369c38ae1db5d170eb1ca4a055ac20ef7c2f7ca916f5001cd9693`
+
+[Histórico de releases](https://github.com/valentelucass/tela-viva-releases/releases)
